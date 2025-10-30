@@ -1,0 +1,13 @@
+name: athena-underwriting
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    - python-dotenv==1.0.0
+    - langchain>=0.2
+    - langchain-openai>=0.2
+    - pypdf>=4
+    - pydantic>=2

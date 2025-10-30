@@ -1,0 +1,10 @@
+{
+  "applicantId": "APP_003",
+  "requestedAmount": 200000,
+  "annualIncome": 45000,
+  "monthlyDebt": 1800,
+  "creditScore": 620,
+  "employmentMonths": 24,
+  "isFirstTimeBuyer": false,
+  "isSelfEmployed": false
+}
